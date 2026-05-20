@@ -1,4 +1,4 @@
-// Enhanced interactions for VisionVox
+// Enhanced interactions for Auth Auth Vision_Vox
 document.addEventListener("DOMContentLoaded", () => {
   // Scroll Reveal for Feature Cards and Flow Steps
   const observerOptions = {
@@ -34,5 +34,5 @@ document.addEventListener("DOMContentLoaded", () => {
     `;
   document.head.appendChild(styleTag);
 
-  console.log("VisionVox Premium Landing Page Active");
+  console.log("Auth Auth Vision_Vox Premium Landing Page Active");
 });
